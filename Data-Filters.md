@@ -1,49 +1,71 @@
-# CRIME TYPE
-## Violent Crime
-- Murder
-- Non-negligent Manslaughter
-- Rape
-- Robbery
-- Aggravated Assault
+See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA53IZsM6inUjBBEzRYK2gbwgGtM/edit#) for more details. 🔒 
+
+# Type of Crime
+
+## Violent Crime	
+* Homicide
+* Rape
+* Robbery
+* Aggravated Assault
 
 ## Property Crime
-- Burglary
-- Larceny/theft
-- Vehicle
-- Arson
+* Arson
+* Burglary
+* Cargo Theft
+* Larceny Theft
+* Motor Vehicle Theft
 
-## Leoka
+## Hate Crime	
 
-# PLACE
-- National
-- Region
-- State
-- County
-- City/Metro Area
-- Community Type
+## Human Trafficking	
 
-# TIME
-- Year
-- Month
-- Time of day
-- Season
+## Law Enforcement Officers Killed and Assaulted (LEOKA)
+		
+# Location
+* United States
+* State
+* County
+* Law Enforcement Agency
+  * Name
+  * Originating Agency Identifier (ORI)
+* Region
+* Population Size
+* Urban vs. Rural
 
-# PEOPLE 
-### (those involved)
-## Offender
-- Age
-- Sex
-- Race
-- Mental Health
+# Time
+* Month
+* Day
+* Year
+		
+# Offender demographics
+* Age
+* Sex
+* Race
+* Ethnicity
+		
+# Victim demographics
+* Age
+* Sex
+* Race
+* Ethnicity
+* Relationship to Offender
+			
+# Incident details		
 
-## Victim
-- (Same filters as offender)
-## Relationship (offender to victim)
+## Number of Victims	
 
-# OTHER 
-### (need a better name for these, or maybe they could actually live in the other categories...?)
-- Arrests
-- Clearance
-- Weapon used
+* Weapon			
+* Property Type
+* Property Value
 
-
+# Bias motivation
+		
+* Race	
+* Religion	
+* Ethnicity	
+* Sexual Orientation	
+* Disability	
+* Gender	
+* Gender Identity	
+* Unknown	
+* No bias	
