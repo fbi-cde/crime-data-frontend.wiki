@@ -2,21 +2,19 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
 
 ## Type of Crime
 
-* Violent Crime	
+* Violent Crime
   * Homicide
   * Rape
   * Robbery
   * Aggravated Assault
-
 * Property Crime
   * Arson
   * Burglary
   * Cargo Theft
   * Larceny Theft
   * Motor Vehicle Theft
-
 * Hate Crime
-* Human Trafficking	
+* Human Trafficking
 * Law Enforcement Officers Killed and Assaulted (LEOKA)
 		
 ## Location
