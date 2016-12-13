@@ -41,6 +41,8 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **CJIS Division** is acceptable on the second reference
 
+* **data** takes a singular verb (like “agenda”) to be more approachable. If you need to draw a distinction between two pieces of data, try using “data sets” instead. For example, “The data is inconclusive,” or “The data sets are inconsistent with each other.”
+
 * **data sets**
 
 * **FBI** always requires an article unless it is being used as a modifier (For example: “Today, the FBI announced that the number of violent crimes went up in 2015. FBI staff members compiled a report for the director.”)
