@@ -12,7 +12,38 @@ _Voice_ is what makes all of your communications sound like they came from the s
 * Informative
 * Honest
 
+## Style guidelines
+
+### Acronyms and abbreviations
+
+* Spell out abbreviations on the first mention, except `the FBI`, which is acceptable on its own.
+
+### Capitalization
+
+* Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
+* Use sentence case for other titles, headings, and subheadings (h2-h4).
+* Unless starting a sentence, do not capitalize “the” before a proper noun (for example: `the Department of Justice`).
+* Do not capitalize official titles unless they precede a name.
+* Capitalize the names of racial, linguistic, tribal, religious, and national groupings of people.
+
+### Numbers
+
+* Use numerals instead of spelling out numbers. Avoid putting a number at the beginning of a sentence or headline.
+* Use the % sign instead of spelling “percent.”
+
+### Punctuation
+
+* Use the oxford comma.
+* Add a single space after each period.
+* Avoid using ampersands.
+
 ## Specific words and phrases
 
-**people**, not persons
+* **CJIS Division** is acceptable on the second reference
+
+* **FBI** always requires an article unless it is being used as a modifier (For example: “Today, the FBI announced that the number of violent crimes went up in 2015. FBI staff members compiled a report for the director.”)
+
+* **people**, not persons
+
+* **Uniform Crime Reporting (UCR) Program**
 
