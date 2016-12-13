@@ -1,7 +1,7 @@
 ## Key documents
 * [[MVP Vision]]
 * [[Data Attributes]]
-* [[Draft Data Filters]]
+* [[Data Filters]]
 * [[Experience Principles]]
 * [[Editorial Notes]]
 * [[Further Reading]]
