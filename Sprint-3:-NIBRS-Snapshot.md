@@ -64,7 +64,11 @@ We are working on a series of questions that will inform CSV design. It would be
 
 ## Key quotes
 
+> “A lot of times I’ll just start playing with the data and if I have questions, I’ll come back to the terms and definitions to fill in the gaps.”
 
+> “When it goes out to the public, give us time to review—I’m not a bigger state, but a week isn’t enough for drill-down comparisons and corrections.”
+
+> “I don’t know if I’d use time of day—officers fill out the data and I run into audit-wise, I refrain from publishing it because so many end up at 12am, or they’ll just put in OO, sergeants don’t have time to check this level of detail”
 
 ## What we learned
 
@@ -83,7 +87,6 @@ We are working on a series of questions that will inform CSV design. It would be
 * Downloads will still be key.
 * Need to send out CSV to more participants but early conversations suggest that people want the full data in the CSV accompanied by good readmes and data descriptions.
 * In terms of the CSV, people care about the overall definition/integrity of the data more so than it’s presentation - they’re used to manipulating the data in order to work with it. 
-
 
 ## Next steps
 
