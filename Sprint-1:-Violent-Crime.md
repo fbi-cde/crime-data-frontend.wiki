@@ -6,7 +6,7 @@
 
 ## User group
 
-Journalists, criminologists, and other crime data experts.
+Journalists, criminologists, and other crime data experts
 
 ## Priorities
 
