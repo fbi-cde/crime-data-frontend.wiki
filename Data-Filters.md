@@ -18,6 +18,7 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
 * Law Enforcement Officers Killed and Assaulted (LEOKA)
 		
 ## Location
+
 * United States
 * State
 * County
@@ -33,27 +34,27 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
 * Day
 * Year
 		
-## Offender demographics
+## Offender Demographics
 * Age
 * Sex
 * Race
 * Ethnicity
 		
-## Victim demographics
+## Victim Demographics
 * Age
 * Sex
 * Race
 * Ethnicity
 * Relationship to Offender
 			
-## Incident details		
+## Incident Details		
 
 * Number of Victims
 * Weapon
 * Property Type
 * Property Value
 
-## Bias motivation
+## Bias Motivation
 		
 * Race	
 * Religion	
