@@ -1,6 +1,6 @@
 See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA53IZsM6inUjBBEzRYK2gbwgGtM/edit#) for more details. 🔒 
 
-# Type of Crime
+## Type of Crime
 
 * Violent Crime	
   * Homicide
@@ -16,12 +16,10 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
   * Motor Vehicle Theft
 
 * Hate Crime	
-
 * Human Trafficking	
-
 * Law Enforcement Officers Killed and Assaulted (LEOKA)
 		
-# Location
+## Location
 * United States
 * State
 * County
@@ -32,29 +30,28 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
 * Population Size
 * Urban vs. Rural
 
-# Time
+## Time
 * Month
 * Day
 * Year
 		
-# Offender demographics
+## Offender demographics
 * Age
 * Sex
 * Race
 * Ethnicity
 		
-# Victim demographics
+## Victim demographics
 * Age
 * Sex
 * Race
 * Ethnicity
 * Relationship to Offender
 			
-# Incident details		
+## Incident details		
 
-## Number of Victims	
-
-* Weapon			
+* Number of Victims
+* Weapon
 * Property Type
 * Property Value
 
