@@ -12,7 +12,7 @@
 * [[Sprint 2: Prototyping: National, State, and Local Data]]
 * [[Sprint 3: Prototyping: NIBRS Snapshot]]
 
-### Summaries
+### Summaries from Discovery
 * [[Stakeholder Insights]]
 * [[User Insights]]
 * [[Open Data Insights]]
