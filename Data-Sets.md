@@ -1,50 +1,50 @@
 ## Violent Crime
-Homicide
-Assault
-Kidnapping
-Sex Crimes
+* Homicide
+* Assault
+* Kidnapping
+* Sex Crimes
 	
 ## Property Crime
-Arson
-Bribery
-Burglary
-Cargo Theft
-Destruction or Vandalism of Property
-Embezzlement
-Extortion and Blackmail
-Fraud
-Counterfeiting and Forgery
-Larceny Theft
-Motor Vehicle Theft
-Robbery
-Stolen Property
+* Arson
+* Bribery
+* Burglary
+* Cargo Theft
+* Destruction or Vandalism of Property
+* Embezzlement
+* Extortion and Blackmail
+* Fraud
+* Counterfeiting and Forgery
+* Larceny Theft
+* Motor Vehicle Theft
+* Robbery
+* Stolen Property
 	
 ## Societal Crime
-Drugs and Narcotics
-Gambling
-Loitering and Vagrancy
-Pornography
-Prostitution
-Weapons Violations
+* Drugs and Narcotics
+* Gambling
+* Loitering and Vagrancy
+* Pornography
+* Prostitution
+* Weapons Violations
 	
 ## Special Reports
-Animal Cruelty
-Hate Crime
-Human Trafficking
-Law Enforcement Officers Killed and Assaulted
-Police Employee Data
+* Animal Cruelty
+* Hate Crime
+* Human Trafficking
+* Law Enforcement Officers Killed and Assaulted
+* Police Employee Data
 	
 ## Arrests
-Bad Checks
-Disorderly Conduct
-Driving Under the Influence
-Drunkenness
-Liquor Law Violations
-Nonviolent Family Offenses
-Peeping Tom
-Runaways
-Trespassing
-All Other Offenses
+* Bad Checks
+* Disorderly Conduct
+* Driving Under the Influence
+* Drunkenness
+* Liquor Law Violations
+* Nonviolent Family Offenses
+* Peeping Tom
+* Runaways
+* Trespassing
+* All Other Offenses
 	
 ## Clearances
 
