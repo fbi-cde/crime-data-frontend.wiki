@@ -6,7 +6,7 @@
 
 ## User group
 
-
+A member of the general public.
 
 ## Priorities
 
