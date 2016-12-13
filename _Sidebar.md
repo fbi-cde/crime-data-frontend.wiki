@@ -10,7 +10,7 @@
 * [[Research Plan]]
 * [[Sprint 1: Prototyping: Murder-Stats]]
 * [[Sprint 2: Prototyping: National, State, and Local Data]]
-* [[Sprint 3: Prototyping: Topic]]
+* [[Sprint 3: Prototyping: NIBRS Snapshot]]
 
 ### Summaries
 * [[Stakeholder Insights]]
