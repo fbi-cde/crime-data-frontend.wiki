@@ -29,7 +29,16 @@ Related questions we will start to explore (but not fully answer) during sprint 
 
 ## Scenario
 
-Carla is a journalist. She is investigating a story on violent crime rates in California. She comes to the CDE to find data that supports her hypothesis that crime is rising in urban areas. She hopes to compare local data to state and national trends.
+Carla is a journalist. She is investigating a story on crime rates in California. She comes to the CDE to find data that supports her hypothesis that crime is rising in urban areas. She hopes to compare local data to state and national trends.
+
+## Key quotes
+
+> “I would want to get to the primary source, see what you’re looking at, get to the CSV file, and proceed from there.”
+
+> “For the general public, the top of this page is a good start. But for reporters, or data nerds like myself, I want to get my hands dirty.”
+
+> “If the FBI could start mapping ORIs, or at least list them to FIPS, that would be really helpful. ”
+
 
 ## What we learned
 
