@@ -3,7 +3,7 @@
 * [[Data Sets]]
 * [[Data Filters]]
 * [[Experience Principles]]
-* [[Editorial Notes]]
+* [[Content Guide]]
 * [[Further Reading]]
 
 ## Research
