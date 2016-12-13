@@ -1,10 +1,9 @@
-## Key documents
+## Product Direction
 * [[MVP Vision]]
 * [[Data Sets]]
 * [[Data Filters]]
 * [[Experience Principles]]
 * [[Content Guide]]
-* [[Further Reading]]
 
 ## Research
 
@@ -14,6 +13,7 @@
 * [[Stakeholder Insights]]
 * [[User Insights]]
 * [[Open Data Insights]]
+* [[Further Reading]]
 
 ### Prototyping
 
