@@ -15,7 +15,7 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
   * Larceny Theft
   * Motor Vehicle Theft
 
-* Hate Crime	
+* Hate Crime
 * Human Trafficking	
 * Law Enforcement Officers Killed and Assaulted (LEOKA)
 		
