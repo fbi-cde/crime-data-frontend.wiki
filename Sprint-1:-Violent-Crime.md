@@ -37,15 +37,20 @@ Carla is a journalist. She is investigating a story on crime rates in California
 
 > “For the general public, the top of this page is a good start. But for reporters, or data nerds like myself, I want to get my hands dirty.”
 
-> “If the FBI could start mapping ORIs, or at least list them to FIPS, that would be really helpful. ”
+> “If the FBI could start mapping ORIs, or at least list them to FIPS, that would be really helpful.”
 
+> “Every reporter is looking for a story nobody has.”
+
+> “What’s the numbers?...Where are the counts?”
 
 ## What we learned
 
-* Key takeaway
-* Key takeaway
+* Context is everything.
+* People want to see the math behind the data. Rates are useful, but we should show counts or formulas on hover for more detail.
+* Journalists find the charts useful, but mainly want to drill into the data downloads.
 
 ## Next steps
 
-* Action item
-* Action item
+* Learn more about CSVs and how people plan on using them outside of the CDE (for example: combining them with census data sets, dumping them into a tool for data analysis).
+* Look into data limits. At what point does a CSV become overwhelming? 
+* Research FIPS, census, and ORI mapping. People want to search by city and law enforcement agency.
