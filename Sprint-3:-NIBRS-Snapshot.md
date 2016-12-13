@@ -6,7 +6,7 @@
 
 ## User group
 
-
+A mix of journalists and members of law enforcement 
 
 ## Priorities
 
@@ -33,10 +33,34 @@
 * To what extent does the design of the CSV matter if most users are going to import the data into another tool for analysis? 
 * What aspects of the data (i.e., definitions, footnotes) are important to explain in a readme or within the CSV? 
 
+### API
+
+* Based on our documentation, is it clear to users what they can and can’t do with the API and if so, how does this align with their expectations? 
+* Is the API easy to setup and use? Does the documentation adequately explain how the data is structured and what various terms/definitions mean? 
+* What types of use cases does the API not appear to support? 
 
 ## Scenario
 
-* 
+### Snapshot
+
+As a woman from Ohio, I want to understand the frequency of rape incidents in recent years and see how those statistics relate to national trends and reporting in general. I also want to understand how the stats break down by age, gender, and relationship.
+
+#### Dimensions
+
+* Counts
+* Rates
+* Offender: age, sex, race, ethnicity
+* Victim: age, sex, race, ethnicity, relationship to offender
+* Location type (house/park/church/etc.)
+* Time of day (aka incident hour)
+
+### Navigation
+
+After gathering internal feedback on high-level wireframes, we will map out the navigation into a basic text outline and make a [Treejack test](https://www.optimalworkshop.com/treejack) with federal employees to see how users react to our assumptions about navigation and information architecture.
+
+### CSV
+
+We are working on a series of questions that will inform CSV design. It would be great if we could show what happens when a user drills-down into a NIBRS highlight presented within the “snapshot” and downloads this data as a CSV. To evaluate potential design approaches, we will show two different types of CSVs - one with aggregated columns and another with more detail, but a wider table width. The CSVs may be dynamically generated, or prepared beforehand, but they should represent the data and scenario that is shown as part of the SnapShot. The CSVs will also include a readme that explains certain elements of the data.
 
 ## Key quotes
 
@@ -44,10 +68,14 @@
 
 ## What we learned
 
-* Key takeaway
-* Key takeaway
+* A user facing distinction between data sources doesn’t seem necessary for comprehension. People didn’t seem to care about SRS v NIBRS, thinking we could solve this within a page by having an attribution link within the visual, etc.
+* State agencies are excited about what we’re thinking and want to use the same level of data viz/stats that we’re thinking of sharing with the general public.
+* Downloads will still be key.
+* Context isn’t just about the data. Defining all the terms is just as important for making this product usable. People loved the glossary feature. We need to link everything together better—it was purposely like that for the test, but people want to click to see definitions, caveats, data declaration, drill into the data, etc.
+
 
 ## Next steps
 
-* Action item
-* Action item
+* Incorporate NIBRS into main page template.
+* Refine navigation based on the Treejack results.
+* Map out the content needs for the MVP. 
