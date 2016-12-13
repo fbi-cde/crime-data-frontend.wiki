@@ -20,8 +20,8 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 ### Capitalization
 
-* Use title case for page titles and brief h1s (use sentence case if the title of a page is a full-length sentences with punctuation).
-* Use sentence case for other titles, headings, and subheadings (h2-h4).
+* Use title case for page titles and brief `h1`s (use sentence case if the title of a page is a full-length sentences with punctuation).
+* Use sentence case for other titles, headings, and subheadings (`h2`-`h4`).
 * Unless starting a sentence, do not capitalize “the” before a proper noun (for example: `the Department of Justice`).
 * Do not capitalize official titles unless they precede a name.
 * Capitalize the names of racial, linguistic, tribal, religious, and national groupings of people.
@@ -29,7 +29,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 ### Numbers
 
 * Use numerals instead of spelling out numbers. Avoid putting a number at the beginning of a sentence or headline.
-* Use the `%` sign instead of spelling out “percent.”
+* Use the `%` sign instead of spelling out _percent_.
 
 ### Punctuation
 
@@ -41,7 +41,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **CJIS Division** is acceptable on the second reference
 
-* **data** takes a singular verb (like “agenda”) to be more approachable. If you need to draw a distinction between two pieces of data, try using “data sets” instead. For example, “The data is inconclusive,” or “The data sets are inconsistent with each other.”
+* **data** takes a singular verb (like _agenda_) to be more approachable. If you need to draw a distinction between two pieces of data, try using _data sets_ instead. For example, “The data is inconclusive,” or “The data sets are inconsistent with each other.”
 
 * **data sets**
 
