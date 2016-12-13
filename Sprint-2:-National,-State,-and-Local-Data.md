@@ -19,6 +19,10 @@ A member of the general public.
 
 After watching the presidential debate, Nate, an undecided voter from Philadelphia, wants to understand if violent crime is up or down. To do this, he compares violent crime rates for his city and state to the nation over a 10 year period (2004–2014). After looking at the data he wants to further understand who are the victims in his city within that timeframe.
 
+## Key quotes
+
+
+
 ## What we learned
 
 * Key takeaway
