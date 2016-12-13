@@ -6,7 +6,8 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 
 ## Key documents
 * [[MVP Vision]]
-* [[Data Attributes]]
+* [[Data Sets]]
+* [[Data Filters]]
 * [[Research Plan]]
 * [[Experience Principles]]
 * [[Further Reading]]
