@@ -69,9 +69,20 @@ We are working on a series of questions that will inform CSV design. It would be
 ## What we learned
 
 * A user facing distinction between data sources doesn’t seem necessary for comprehension. People didn’t seem to care about SRS v NIBRS, thinking we could solve this within a page by having an attribution link within the visual, etc.
+  * When we present elements of summary and NIBRS data together, advanced users will want to know the extent to which they are related so they can analyze the data responsibly.
+  * Summary data seems to anonymize the data, but NIBRS started to humanize it by showing who was affected and how by crime. 
+ 
 * State agencies are excited about what we’re thinking and want to use the same level of data viz/stats that we’re thinking of sharing with the general public.
+* Keeping the charts simple and easily understandable will make the data more widely accessible and usable. (Also, makes it feel more transparent.)
+
+* Context isn’t just about the data.
+  * Defining all the terms is just as important for making this product usable. People loved the glossary feature.
+  * We need to link everything together better—it was purposely like that for the test, but people want to click to see definitions, caveats, data declaration, drill into the data, etc.
+  * People are quick to make inferences about the data and create patterns - we have to be careful to present only what the data shows and not mislead people about what the data does or does not imply.
+
 * Downloads will still be key.
-* Context isn’t just about the data. Defining all the terms is just as important for making this product usable. People loved the glossary feature. We need to link everything together better—it was purposely like that for the test, but people want to click to see definitions, caveats, data declaration, drill into the data, etc.
+* Need to send out CSV to more participants but early conversations suggest that people want the full data in the CSV accompanied by good readmes and data descriptions.
+* In terms of the CSV, people care about the overall definition/integrity of the data more so than it’s presentation - they’re used to manipulating the data in order to work with it. 
 
 
 ## Next steps
