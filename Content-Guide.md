@@ -45,9 +45,17 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **data sets**
 
+* **federal**
+
 * **FBI** always requires an article unless it is being used as a modifier (For example: “Today, the FBI announced that the number of violent crimes went up in 2015. FBI staff members compiled a report for the director.”)
+
+* **Hierarchy Rule**
+
+* **National Incident-Based Reporting System (NIBRS)**
 
 * **people**, not _persons_
 
 * **Uniform Crime Reporting (UCR) Program**
+
+* **U.S. government**
 
