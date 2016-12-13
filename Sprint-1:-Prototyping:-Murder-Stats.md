@@ -29,7 +29,7 @@ Related questions we will start to explore (but not fully answer) during sprint 
 
 ## Scenario
 
-To facilitate testing the team developed a “storyboard” to articulate the key moments our sample journalist would experience as they search for and access UCR data. These moments include formulating a search, accessing and refining the results, learning more about what the data means, viewing the results in different ways, and sharing results with others. The images below describe the overarching flow, but are not necessarily representative of what the individual views may look like.  
+Carla is a journalist. She is investigating a story on violent crime rates in California. She comes to the CDE to find data that supports her hypothesis that crime is rising in urban areas. She hopes to compare local data to state and national trends.
 
 ## What we learned
 
