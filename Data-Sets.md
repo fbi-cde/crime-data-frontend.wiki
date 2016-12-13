@@ -1,4 +1,4 @@
-For the MVP list, see the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA53IZsM6inUjBBEzRYK2gbwgGtM/edit#). 🔒 
+For the MVP list, see the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA53IZsM6inUjBBEzRYK2gbwgGtM/edit#) 🔒 
 
 ## Violent Crime
 * Homicide
