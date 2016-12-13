@@ -10,5 +10,3 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 * [[Data Filters]]
 * [[Experience Principles]]
 * [[Content Guide]]
-* [[Research Plan]]
-* [[Further Reading]]
