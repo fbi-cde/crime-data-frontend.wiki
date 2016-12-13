@@ -29,7 +29,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 ### Numbers
 
 * Use numerals instead of spelling out numbers. Avoid putting a number at the beginning of a sentence or headline.
-* Use the % sign instead of spelling “percent.”
+* Use the `%` sign instead of spelling out “percent.”
 
 ### Punctuation
 
