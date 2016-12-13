@@ -6,14 +6,13 @@
 * [[Content Guide]]
 * [[Further Reading]]
 
-## Initial research
+## Research
+### Discovery
 * [[Research Plan]]
 * [[Stakeholder Insights]]
 * [[User Insights]]
 * [[Open Data Insights]]
-
-## Prototyping
-
+### Prototyping
 * [[Sprint 1: Violent Crime]]
 * [[Sprint 2: National, State, and Local Data]]
 * [[Sprint 3: NIBRS Snapshot]]
