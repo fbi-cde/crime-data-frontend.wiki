@@ -55,7 +55,7 @@ See the [Content Map](https://docs.google.com/spreadsheets/d/1gRN0bjp-2D9OdXtsA5
 * Property Type
 * Property Value
 
-# Bias motivation
+## Bias motivation
 		
 * Race	
 * Religion	
