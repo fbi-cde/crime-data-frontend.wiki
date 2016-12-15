@@ -1,6 +1,6 @@
 ## Product Direction
 * [[MVP Vision]]
-* [[Data Sets]]
+* [[Datasets]]
 * [[Data Filters]]
 * [[Experience Principles]]
 * [[Content Guide]]
