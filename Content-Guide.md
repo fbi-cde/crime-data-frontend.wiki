@@ -43,7 +43,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **data** takes a singular verb (like _agenda_) to be more approachable. If you need to draw a distinction between two pieces of data, try using _datasets_ instead. For example, “The data is inconclusive,” or “The datasets are inconsistent with each other.”
 
-* **datasets**
+* **dataset**
 
 * **federal**
 
