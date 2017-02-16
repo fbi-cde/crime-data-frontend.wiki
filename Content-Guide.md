@@ -58,6 +58,8 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **people**, not _persons_
 
+* **statistics** may imply a false sense of accuracy or certainty in the data. When in doubt, use _data_ instead.
+
 * **Uniform Crime Reporting (UCR) Program**
 
 * **U.S. government**
