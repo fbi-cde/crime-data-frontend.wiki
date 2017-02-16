@@ -54,11 +54,13 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **law enforcement agencies**, not _LEAs_
 
-* **National Incident-Based Reporting System (NIBRS)**
+* **National Incident-Based Reporting System (NIBRS)** is the FBI’s incident-based reporting system for crimes known to law enforcement. For clarity, we refer to this type of crime data as _incident-level (NIBRS) data_ or _individual incident reports_.
 
 * **people**, not _persons_
 
 * **statistics** may imply a false sense of accuracy or certainty in the data. When in doubt, use _data_ instead.
+
+* **Summary Reporting System (SRS)** is the FBI’s reporting system for summarizing crime trends and arrests known to law enforcement. For clarity, we refer to this type of crime data as _summary (SRS) data_.
 
 * **Uniform Crime Reporting (UCR) Program**
 
