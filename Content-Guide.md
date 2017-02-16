@@ -51,6 +51,8 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **Hierarchy Rule**
 
+* *law enforcement agencies**, no acronym
+
 * **National Incident-Based Reporting System (NIBRS)**
 
 * **people**, not _persons_
