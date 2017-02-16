@@ -52,7 +52,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **Hierarchy Rule**
 
-* **law enforcement agencies**, no acronym
+* **law enforcement agencies**, not LEAs
 
 * **National Incident-Based Reporting System (NIBRS)**
 
