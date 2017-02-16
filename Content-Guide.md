@@ -20,7 +20,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 ### Capitalization
 
-* Use title case for page titles and brief `h1`s (use sentence case if the title of a page is a full-length sentences with punctuation).
+* Use title case for page titles, `h1`s, chart headings, and crime labels.
 * Use sentence case for other titles, headings, and subheadings (`h2`-`h4`).
 * Unless starting a sentence, do not capitalize “the” before a proper noun (for example: `the Department of Justice`).
 * Do not capitalize official titles unless they precede a name.
