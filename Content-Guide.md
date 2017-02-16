@@ -17,6 +17,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 ### Acronyms and abbreviations
 
 * Spell out abbreviations on the first mention, except `the FBI`, which is acceptable on its own.
+* For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 
 ### Capitalization
 
