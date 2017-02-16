@@ -1,4 +1,4 @@
-_Draft principles to guide the design and decision-making process._
+_High-level principles to guide the design and decision-making process._
 
 ## Show me the way and let me explore
 * Make it easy to search, view, and export the data
