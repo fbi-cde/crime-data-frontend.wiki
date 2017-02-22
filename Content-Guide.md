@@ -54,7 +54,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **law enforcement agencies**, not _LEAs_
 
-* **National Incident-Based Reporting System (NIBRS)** is the FBI’s incident-based reporting system for crimes known to law enforcement. For clarity, we refer to this type of crime data as _incident-level (NIBRS) data_ or _individual incident reports_ in narrative text.
+* **National Incident-Based Reporting System (NIBRS)** is the FBI’s incident-based reporting system for crimes known to law enforcement. For clarity, we refer to this type of crime data as _incident-based (NIBRS) data_ or _individual incident reports_ in narrative text.
 
 * **people**, not _persons_
 
