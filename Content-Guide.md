@@ -54,6 +54,10 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **law enforcement agencies**, not _LEAs_
 
+* **location** refers to the geographical or jurisdictional region where crimes occur. Uniform Crime Reporting data is voluntarily reported city, county, state, tribal, university and college, and federal law enforcement agencies.
+
+* **location type** refers to the kind of building or location where a crime was committed (such as an office building or residence). This is a standard [NIBRS data element](https://ucr.fbi.gov/nibrs/nibrs-user-manual).
+
 * **National Incident-Based Reporting System (NIBRS)** is the FBI’s incident-based reporting system for crimes known to law enforcement. For clarity, we refer to this type of crime data as _incident-based (NIBRS) data_ or _individual incident reports_ in narrative text.
 
 * **people**, not _persons_
