@@ -36,7 +36,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * Use the oxford comma.
 * Add a single space after each period.
-* Avoid using ampersands.
+* Avoid using ampersands except in `Downloads & Documentation`.
 
 ## Specific words and phrases
 
