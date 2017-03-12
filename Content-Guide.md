@@ -4,7 +4,7 @@ Follow the [AP Stylebook](http://www.apstylebook.com/) unless otherwise noted he
 
 ## Voice
 
-_Voice_ is what makes all of your communications sound like they came from the same place. The CDE should sound like the people behind the data at CJIS:
+_Voice_ is what makes all of your communications sound like they came from the same place. The Crime Data Explorer should sound like the people behind the data at CJIS:
 
 * Approachable
 * Conversational
